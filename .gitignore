@@ -1,0 +1,15 @@
+# KAT Advanced Medical Source & Dev Files
+KAM-dev-Tomcat/
+@Kat-Advanced-Medical-3.2.0/
+@AED_S.rar
+image.png
+
+# Never commit private signing keys
+*.biprivatekey
+aeds_src/keys/*.biprivatekey
+
+# Build / OS temp files
+*.bin
+Thumbs.db
+desktop.ini
+.DS_Store

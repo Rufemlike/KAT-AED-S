@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="AEDS">
+    <Package name="Main">
+        <Key ID="STR_AEDS_DisplayName">
+            <English>AED S (HeartSave 6)</English>
+            <Russian>Дефибриллятор AED S (HeartSave 6)</Russian>
+        </Key>
+        <Key ID="STR_AEDS_ShortName">
+            <English>AED S</English>
+            <Russian>AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_Description">
+            <English>PRIMEDIC HeartSave 6 automated/manual defibrillator with ECG and heart rate monitor.</English>
+            <Russian>Полуавтоматический и ручной дефибриллятор-монитор PRIMEDIC HeartSave 6 с дисплеем ЭКГ и ЧСС.</Russian>
+        </Key>
+        <Key ID="STR_AEDS_Place">
+            <English>Place AED S</English>
+            <Russian>Установить AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_ViewMonitor">
+            <English>View AED S Monitor</English>
+            <Russian>Посмотреть монитор AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_Action_PlacePads">
+            <English>Place AED S Pads</English>
+            <Russian>Наложить электроды AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_Station_Action_PlacePads">
+            <English>Station: Place AED S Pads</English>
+            <Russian>Станция: наложить электроды AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_Vehicle_Action_PlacePads">
+            <English>Vehicle: Place AED S Pads</English>
+            <Russian>Транспорт: наложить электроды AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_EnableAudio">
+            <English>Enable AED S Audio</English>
+            <Russian>Включить звук AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_DisableAudio">
+            <English>Disable AED S Audio</English>
+            <Russian>Отключить звук AED S</Russian>
+        </Key>
+        <Key ID="STR_AEDS_QuickView_StatusLog">
+            <English>AED S: HR: %1</English>
+            <Russian>AED S: ЧСС: %1</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_CheckPads">
+            <English>CHECK PADS</English>
+            <Russian>НЕТ ЭЛЕКТРОДОВ</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_LeadII">
+            <English>AED S | II</English>
+            <Russian>AED S | II</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_Shocks">
+            <English>SHOCKS</English>
+            <Russian>РАЗР.</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_BeepOn">
+            <English>AUDIO: ON</English>
+            <Russian>ЗВУК: ВКЛ</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_BeepOff">
+            <English>AUDIO: OFF</English>
+            <Russian>ЗВУК: ВЫКЛ</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_Standby">
+            <English>READY</English>
+            <Russian>ГОТОВО</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_Analyzing">
+            <English>ANALYZING</English>
+            <Russian>АНАЛИЗ ЭКГ</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_StandClear">
+            <English>STAND CLEAR</English>
+            <Russian>ОТОЙДИТЕ</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_NoShock">
+            <English>NO SHOCK</English>
+            <Russian>РАЗРЯД НЕ НУЖЕН</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_PerformCPR">
+            <English>DO CPR</English>
+            <Russian>ДЕЛАЙТЕ СЛР</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_ShockAdvised">
+            <English>SHOCK ADVISED</English>
+            <Russian>НУЖЕН РАЗРЯД</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_Charging">
+            <English>CHARGING...</English>
+            <Russian>ЗАРЯДКА...</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_Charged">
+            <English>CHARGED</English>
+            <Russian>ЗАРЯЖЕНО</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_PushShock">
+            <English>PUSH SHOCK</English>
+            <Russian>ЖМИТЕ РАЗРЯД</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_EnergyDelivered">
+            <English>SHOCK GIVEN</English>
+            <Russian>РАЗРЯД ДАН</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_PushAnalyze">
+            <English>ANALYZE / CPR</English>
+            <Russian>АНАЛИЗ / СЛР</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_Disarmed">
+            <English>DISARMED</English>
+            <Russian>СБРОШЕНО</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_CancelCharge">
+            <English>DISARM</English>
+            <Russian>СБРОС</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_TooltipPower">
+            <English>Close Monitor</English>
+            <Russian>Закрыть монитор</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_TooltipUp">
+            <English>Increase Energy</English>
+            <Russian>Увеличить энергию</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_TooltipDown">
+            <English>Decrease Energy</English>
+            <Russian>Уменьшить энергию</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_TooltipAnalyze">
+            <English>Analyze Rhythm (Auto AED)</English>
+            <Russian>Анализ ритма (Авто AED)</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_TooltipCharge">
+            <English>Manual Charge</English>
+            <Russian>Ручной заряд</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_TooltipShock">
+            <English>Deliver Shock</English>
+            <Russian>Нанести разряд</Russian>
+        </Key>
+        <Key ID="STR_AEDS_UI_TooltipAudio">
+            <English>Toggle HR Beep Audio</English>
+            <Russian>Вкл/Выкл звуковой сигнал ЧСС</Russian>
+        </Key>
+        <Key ID="STR_AEDS_Setting_Category">
+            <English>AED S (HeartSave 6)</English>
+            <Russian>AED S (HeartSave 6)</Russian>
+        </Key>
+        <Key ID="STR_AEDS_Setting_SuccessRate">
+            <English>AED S Success Chance</English>
+            <Russian>Шанс успеха AED S</Russian>
+        </Key>
+    </Package>
+</Project>

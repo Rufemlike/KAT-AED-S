@@ -1,0 +1,12 @@
+name = "AED S - PRIMEDIC HeartSave 6 (KAT Addon)";
+dir = "@AED_S";
+picture = "aeds_logo_ca.paa";
+logo = "aeds_logo_ca.paa";
+logoOver = "aeds_logo_ca.paa";
+tooltip = "AED S (HeartSave 6)";
+tooltipOwned = "AED S (HeartSave 6)";
+overview = "Добавляет дефибриллятор-монитор PRIMEDIC HeartSave 6 (AED S) для KAT Advanced Medical — переходную ступень между AED и AED-X с интерактивным экраном ЭКГ и ЧСС.";
+author = "Rufemlike";
+overviewPicture = "aeds_logo_ca.paa";
+overviewText = "AED S (HeartSave 6)";
+overviewFootnote = "";
