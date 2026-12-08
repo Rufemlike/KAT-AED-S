@@ -1,6 +1,6 @@
-# AED S (PRIMEDIC HeartSave 6) — KAT Advanced Medical Addon
+# AED S — KAT Advanced Medical Addon
 
-Мод для **Arma 3**, добавляющий дефибриллятор-монитор **PRIMEDIC HeartSave 6 (`aeds_AED_S`)** в экосистему **KAT Advanced Medical** как переходную ступень между базовым `kat_AED` и продвинутым `kat_X_AED`.
+Мод для **Arma 3**, добавляющий дефибриллятор-монитор ** (`aeds_AED_S`)** в экосистему **KAT Advanced Medical** как переходную ступень между базовым `kat_AED` и продвинутым `kat_X_AED`.
 
 **Автор:** Rufemlike
 
