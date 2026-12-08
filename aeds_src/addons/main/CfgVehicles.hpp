@@ -5,7 +5,7 @@ class CfgVehicles {
         scopeCurator = 2;
         displayName = "$STR_AEDS_DisplayName";
         author = "Rufemlike";
-        model = "\A3\Structures_F_EPA\Items\Medical\Defibrillator_F.p3d";
+        model = "\aeds\addons\main\models\aeds.p3d";
         class TransportItems {
             class _xx_aeds_AED_S {
                 name = "aeds_AED_S";

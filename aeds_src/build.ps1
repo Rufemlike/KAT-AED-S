@@ -32,6 +32,7 @@ Copy-Item (Join-Path $AddonSrc "XEH_preInit.sqf") $Stage
 Copy-Item (Join-Path $AddonSrc "XEH_postInit.sqf") $Stage
 Copy-Item (Join-Path $AddonSrc "`$PBOPREFIX`$") $Stage
 Copy-Item (Join-Path $AddonSrc "functions") $Stage -Recurse
+Copy-Item (Join-Path $AddonSrc "models") $Stage -Recurse -Exclude "*.png"
 Copy-Item (Join-Path $AddonSrc "ui") $Stage -Recurse -Exclude "*.hpp"
 
 # Clean old bisign files before packing/signing

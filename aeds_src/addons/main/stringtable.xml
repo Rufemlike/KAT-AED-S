@@ -10,8 +10,8 @@
             <Russian>AED S</Russian>
         </Key>
         <Key ID="STR_AEDS_Description">
-            <English>PRIMEDIC HeartSave 6 automated/manual defibrillator with ECG and heart rate monitor.</English>
-            <Russian>Полуавтоматический и ручной дефибриллятор-монитор PRIMEDIC HeartSave 6 с дисплеем ЭКГ и ЧСС.</Russian>
+            <English>automated/manual defibrillator .</English>
+            <Russian>Полуавтоматический и ручной дефибриллятор-монитор .</Russian>
         </Key>
         <Key ID="STR_AEDS_Place">
             <English>Place AED S</English>
@@ -146,8 +146,8 @@
             <Russian>Вкл/Выкл звуковой сигнал ЧСС</Russian>
         </Key>
         <Key ID="STR_AEDS_Setting_Category">
-            <English>AED S (HeartSave 6)</English>
-            <Russian>AED S (HeartSave 6)</Russian>
+            <English>AED S</English>
+            <Russian>AED S</Russian>
         </Key>
         <Key ID="STR_AEDS_Setting_SuccessRate">
             <English>AED S Success Chance</English>
