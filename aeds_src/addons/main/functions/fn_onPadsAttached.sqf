@@ -87,7 +87,7 @@ if ((_patient getVariable ["aeds_main_hrBeepPFH", -1]) isEqualTo -1) then {
 
         if (aeds_main_beepPlaying) exitWith {};
 
-        private _soundSource = [_patient, _prov select 0] select ((_prov select 1) isEqualTo 1);
+        private _soundSource = [_patient, _prov select 0] select ((_prov select 1) isEqualTo 1 && {!isNull (_prov select 0)});
         private _hr = _patient getVariable ["ace_medical_heartRate", 0];
         private _advRhythm = missionNamespace getVariable ["kat_circulation_AdvRhythm", true];
         private _cardiacState = _patient getVariable ["kat_circulation_cardiacArrestType", 0];
